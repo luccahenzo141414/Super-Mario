@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mario Bross</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="header">
+        <img src="./assets/logo-header.png" alt="Logo-cabecalho-mario">
+        <a>Home</a>
+        <a onclick="MostarForm()">Fale conosco</a>
+        <a href="servicos.html" >Nossos Serviços</a>
+
+    </div>
+
+
+    <div class="caixa-principai">
+
+        <div class="container-info-texto">
+
+            <img class="logo-inicial" src="./assets/logo.png" alt="Logo-site-mario">
+
+
+            <p>
+                🔧 Encanadores <span style="color: rgb(196, 10, 10);">Mario</span> & <span
+                    style="color: rgb(24, 136, 2);">Luigi</span>: Soluções Hidráulicas com Estilo!</p>
+            <br>
+
+            <p>
+                Você já passou pelo sufoco de uma emergência hidráulica?
+                Vazamentos inesperados, canos entupidos ou aquela torneira que não para de pingar e tira sua paz?
+
+                Não se preocupe — nós estamos aqui para salvar o seu dia!
+
+                Apresentamos os encanadores mais famosos do Reino dos Cogumelos: Mario e Luigi! 🍄
+                Com experiência, agilidade e muito estilo, resolvemos qualquer problema hidráulico com eficiência e bom
+                humor.
+
+            </p>
+
+            <button onclick="MostarForm ()">Entre em Contato </button>
+
+        </div>
+
+
+
+        <div class="logo-mario-luigi">
+            <img class="img-mario" src="./assets/mario.png" alt="Mario-Luigi">
+        </div>
+
+    </div>
+
+    <div class="container-video">
+
+        <video src="./assets/video.mp4" autoplay loop muted></video>
+        <div class="mascara-video"></div>
+    </div>
+
+
+    <div class="Rodape">
+        <a href="https://wa.me/5512978182213?text=Ol%C3%A1%20quero%20um%20Servi%C3%A7o%20do%20Mario!!"
+            class="Link-rodape">
+            <img src="./assets/whatsapp.png" alt="img-whatsapp">
+        </a>
+    </div>
+
+    <form  
+    class="formulario"   
+  action="https://formcarry.com/s/HV2fyItodQM"
+  method="POST"
+  enctype="multipart/form-data"
+    >
+        <input type="text" placeholder="Seu nome" name="nome" >
+        <input type="email" placeholder="Seu Email" name="email" >
+        <textarea placeholder="Digite seu problema aqui..." name="problema"></textarea>
+        <button type="submit">Entrar em contato</button>
+    </form> 
+      
+   
+
+
+
+     <div class="mascara-formulario" Onclick="esconderForm ()"></div>  
+         
+
+</body> 
+ <script src="scripty.js"></script>
+
+</html>
